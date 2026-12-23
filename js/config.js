@@ -5,36 +5,41 @@
 window.LINKTREE_CONFIG = {
   profile: {
     name: "KOMSOS RPD",
-    verified: true,
-    subtitle: "Paroki Ratu Pencinta Damai • Surabaya",
+    subtitle: "Paroki Ratu Pencinta Damai Surabaya",
     bio: "Kanal resmi komunikasi sosial, warta paroki, dan publikasi digital umat Paroki RPD Surabaya.",
-    // Opsional: isi dengan path gambar logo (contoh: "./assets/logo-komsos.png").
-    // Jika kosong (""), otomatis menampilkan emblem SVG KOMSOS RPD.
-    avatarUrl: "",
-    avatarAlt: "Logo KOMSOS RPD Paroki Ratu Pencinta Damai Surabaya",
+    logoUrl: "./assets/logo-komsos-white.png",
+    logoAlt: "Logo KOMSOS RPD Paroki Ratu Pencinta Damai Surabaya",
     shareTitle: "KOMSOS RPD — Tautan Resmi",
     shareText: "Akses seluruh kanal resmi Warta RPD & KOMSOS Paroki Ratu Pencinta Damai Surabaya."
   },
   links: [
     {
       id: "facebook",
-      label: "WARTA RPD",
+      label: "Warta RPD",
       platform: "Facebook",
-      url: "https://www.facebook.com/warta.rpd",
+      url: "https://www.facebook.com/warta.rpd.7779",
       icon: "facebook",
       accent: "#1877F2"
     },
     {
-      id: "instagram",
-      label: "WARTARPD",
+      id: "instagram-warta",
+      label: "wartarpd",
       platform: "Instagram",
       url: "https://www.instagram.com/wartarpd/",
       icon: "instagram",
       accent: "#E1306C"
     },
     {
+      id: "instagram-komsos",
+      label: "komsos_rpd",
+      platform: "Instagram",
+      url: "https://www.instagram.com/komsos_rpd/",
+      icon: "instagram",
+      accent: "#E1306C"
+    },
+    {
       id: "website",
-      label: "Parokirpd.com",
+      label: "https://parokirpd.com",
       platform: "Website Resmi",
       url: "https://parokirpd.com",
       icon: "website",
@@ -42,7 +47,7 @@ window.LINKTREE_CONFIG = {
     },
     {
       id: "tiktok",
-      label: "KOMSOS_RPD",
+      label: "komsos_rpd",
       platform: "TikTok",
       url: "https://www.tiktok.com/@komsos_rpd",
       icon: "tiktok",
@@ -50,11 +55,20 @@ window.LINKTREE_CONFIG = {
     },
     {
       id: "youtube",
-      label: "KOMSOS_RPD",
+      label: "Komsos RPD",
       platform: "YouTube",
       url: "https://www.youtube.com/@KomsosRPD",
       icon: "youtube",
       accent: "#FF0000"
+    },
+    {
+      id: "whatsapp",
+      label: "WhatsApp",
+      platform: "WhatsApp",
+      // Ganti nomor di bawah dengan nomor WhatsApp resmi KOMSOS / Paroki RPD (format 628xxx tanpa + atau 0)
+      url: "https://chat.whatsapp.com/CsoUfXiln9a4Z2cyog0o8c",
+      icon: "whatsapp",
+      accent: "#25D366"
     }
   ],
   footer: {
